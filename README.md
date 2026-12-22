@@ -1,33 +1,37 @@
 # My AI Product Strategy
 
-> A living strategy built across 6 sessions. Each module adds one component. By Module 6, this repo IS your strategy — version-controlled, board-ready, portable.
+> My final project for Product School's **AI Product Strategy for Leaders** certification. A board-ready AI strategy for a product I lead, built across six in-class labs.
+
+This is a **template repo**. Click **Use this template → Create a new repository**, name it `my-ai-product-strategy`, choose **Public**, and fill in one folder per module as you go. The Module 6 Pitch Builder reads your files straight from GitHub, which only works on a public repo. Public repos are searchable, so keep anything confidential out of it.
 
 ---
 
-## Strategy at a Glance
+## Deliverables at a glance
 
-| Component | Module | Status | Key Artifact |
-|-----------|--------|--------|-------------|
-| **The Bet** | M1 | [ ] | `01-the-bet/` |
-| **The Moat** | M2 | [ ] | `02-the-moat/` |
-| **The Margin** | M3 | [ ] | `03-the-margin/` |
-| **The Contract** | M4 | [ ] | `04-the-contract/` |
-| **The Guardrails** | M5 | [ ] | `05-the-guardrails/` |
-| **The Pitch** | M6 | [ ] | `06-the-pitch/` |
+| # | Deliverable | Module | Status | File |
+|---|---|---|---|---|
+| 1 | **The Bet** (your AI bet, its scores and a prototype) | M1 | ☐ | `01-the-bet/ai-bet.md` |
+| 2 | **The Moat** (what competitors cannot copy) | M2 | ☐ | `02-the-moat/data-flywheel.md`, `02-the-moat/kill-switch.md` |
+| 3 | **The Margin** (cost and pricing) | M3 | ☐ | `03-the-margin/cost-curve.md` |
+| 4 | **The Contract** (the reliability promise) | M4 | ☐ | `04-the-contract/golden-dataset.md` |
+| 5 | **The Guardrails** (what holds as it grows) | M5 | ☐ | `05-the-guardrails/compounding-system.md` |
+| 6 | **The Pitch** (roadmap and board presentation) | M6 | ☐ | `06-the-pitch/roadmap.md`, `final-presentation.html` |
+
+## The strategy in one sentence
+
+_What is your product, what is the AI bet, and what are you asking your CEO or board to decide?_
 
 ---
 
 ## The Bet (M1)
 
-**What we're building, for whom, why now.**
+**The AI bet you would fund, and where a competitor could take it from you.**
 
-- **Product:**
-- **AI Value Archetype:**
-- **Vulnerability Scores:** Moat __/5 · Data __/5 · Platform __/5
-- **Top Risk:**
-- **Confidence:** H / M / L
-- **Prototype:** [link]
-- **Kill Criteria:**
+- **Product:** _____
+- **The bet:** _____
+- **Kill criterion:** _____
+- **Scores:** Moat _/5 · Data _/5 · Platform _/5
+- **Prototype link:** _____
 
 → Details: [`01-the-bet/`](01-the-bet/)
 
@@ -100,3 +104,33 @@
 - **Key Metric:**
 
 → Details: [`06-the-pitch/`](06-the-pitch/)
+
+---
+
+## How to submit
+
+- In Module 6, generate your board presentation in the Pitch Builder. It pulls your work from this repo. Commit `final-presentation.html` to the root of this repo.
+- You have 7 days from the day your cohort ends to submit your presentation and the link to this repo on the learning platform.
+
+---
+
+## Repo structure
+
+```
+my-ai-product-strategy/
+├── README.md                          ← Living Strategy dashboard
+├── 01-the-bet/
+│   └── ai-bet.md                      ← M1: your bet, its scores and prototype link
+├── 02-the-moat/
+│   ├── data-flywheel.md               ← M2: flywheel loops + positioning
+│   └── kill-switch.md                 ← M2: vendor portability audit
+├── 03-the-margin/
+│   └── cost-curve.md                  ← M3: costs, pricing, stress tests
+├── 04-the-contract/
+│   └── golden-dataset.md              ← M4: evals, confidence UX, reliability
+├── 05-the-guardrails/
+│   └── compounding-system.md          ← M5: loops, governance, shadow AI
+├── 06-the-pitch/
+│   └── roadmap.md                     ← M6: roadmap + board pitch
+└── final-presentation.html            ← M6: your board presentation
+```
