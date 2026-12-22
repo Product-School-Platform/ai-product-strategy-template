@@ -19,15 +19,13 @@
 
 ## The Bet (M1)
 
-**What we're building, for whom, why now.**
+**The AI bet you would fund, and where a competitor could take it from you.**
 
-- **Product:**
-- **AI Value Archetype:**
-- **Vulnerability Scores:** Moat __/5 · Data __/5 · Platform __/5
-- **Top Risk:**
-- **Confidence:** H / M / L
-- **Prototype:** [link]
-- **Kill Criteria:**
+- **Product:** _____
+- **The bet:** _____
+- **Kill criterion:** _____
+- **Scores:** Moat _/5 · Data _/5 · Platform _/5
+- **Prototype link:** _____
 
 → Details: [`01-the-bet/`](01-the-bet/)
 
