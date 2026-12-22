@@ -4,15 +4,17 @@
 
 Fill this in from the Module 1 Lab Guide: click **Copy markdown** there and paste it over this file.
 
+## AI Value Archetype
+
+_Automator, Copilot, Oracle, Creator or Orchestrator_
+
+## Product
+
 **Product:** _____
 
 ## The Bet in One Sentence
 
 _____
-
-## AI Value Archetype
-
-_Automator, Copilot, Oracle, Creator or Orchestrator_
 
 ## Odds
 
