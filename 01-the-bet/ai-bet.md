@@ -1,6 +1,6 @@
 # My AI Bet
 
-> Module 1 · The Bet
+> Module 1 · Validate an AI Bet Before You Fund It
 
 Fill this in from the Module 1 Lab Guide: click **Copy markdown** there and paste it over this file.
 
