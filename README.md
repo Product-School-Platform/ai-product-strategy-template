@@ -25,7 +25,7 @@ _What is your product, what is the AI bet, and what are you asking your CEO or b
 
 ## The Bet (M1)
 
-**The AI bet you would fund, and where a competitor could take it from you.**
+**The AI bet you would fund, and what would make you stop it.**
 
 - **Product:** _____
 - **The bet:** _____
