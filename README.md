@@ -12,7 +12,7 @@ This is a **template repo**. Click **Use this template → Create a new reposito
 |---|---|---|---|---|
 | 1 | **The Bet** (your AI bet, its scores and a prototype) | M1 | ☐ | `01-the-bet/ai-bet.md` |
 | 2 | **The Moat** (why customers stay) | M2 | ☐ | `02-the-moat/moat-plan.md` |
-| 3 | **The Margin** (cost and pricing) | M3 | ☐ | `03-the-margin/cost-curve.md` |
+| 3 | **The Margin** (cost and price) | M3 | ☐ | `03-the-margin/cost-curve.md` |
 | 4 | **The Contract** (the reliability promise) | M4 | ☐ | `04-the-contract/golden-dataset.md` |
 | 5 | **The Guardrails** (what holds as it grows) | M5 | ☐ | `05-the-guardrails/compounding-system.md` |
 | 6 | **The Pitch** (roadmap and board presentation) | M6 | ☐ | `06-the-pitch/roadmap.md`, `final-presentation.html` |
@@ -52,13 +52,13 @@ _What is your product, what is the AI bet, and what are you asking your CEO or b
 
 ## The Margin (M3)
 
-**Will this make money or bleed it?**
+**What your AI costs, and what you charge for it.**
 
-- **Gross Margin (current):**
-- **Gross Margin (AI-adjusted):**
-- **Pricing Model:**
-- **Cascading Strategy:**
-- **Break-even at:**
+- **Gross margin today:**
+- **Gross margin with routing:**
+- **What we sell:** [access or outcome, and the unit of work]
+- **Pricing model and price level:**
+- **We want approval to:**
 
 → Details: [`03-the-margin/`](03-the-margin/)
 
@@ -123,7 +123,7 @@ my-ai-product-strategy/
 ├── 02-the-moat/
 │   └── moat-plan.md                   ← M2: your moats and your plan for a model change
 ├── 03-the-margin/
-│   └── cost-curve.md                  ← M3: costs, pricing, stress tests
+│   └── cost-curve.md                  ← M3: margin, cost curve and pricing
 ├── 04-the-contract/
 │   └── golden-dataset.md              ← M4: evals, confidence UX, reliability
 ├── 05-the-guardrails/
