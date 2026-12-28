@@ -112,9 +112,9 @@ Why: _____
 
 ## 4. Tell your board
 
-**Before (traditional SaaS):** _____
+**Before the AI bet:** _____
 
-**After (AI-enabled):** _____
+**With the AI bet and your new price:** _____
 
 **Net margin shift:** _____
 
