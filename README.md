@@ -11,7 +11,7 @@ This is a **template repo**. Click **Use this template → Create a new reposito
 | # | Deliverable | Module | Status | File |
 |---|---|---|---|---|
 | 1 | **The Bet** (your AI bet, its scores and a prototype) | M1 | ☐ | `01-the-bet/ai-bet.md` |
-| 2 | **The Moat** (what competitors cannot copy) | M2 | ☐ | `02-the-moat/data-flywheel.md`, `02-the-moat/kill-switch.md` |
+| 2 | **The Moat** (why customers stay) | M2 | ☐ | `02-the-moat/moat-plan.md` |
 | 3 | **The Margin** (cost and pricing) | M3 | ☐ | `03-the-margin/cost-curve.md` |
 | 4 | **The Contract** (the reliability promise) | M4 | ☐ | `04-the-contract/golden-dataset.md` |
 | 5 | **The Guardrails** (what holds as it grows) | M5 | ☐ | `05-the-guardrails/compounding-system.md` |
@@ -39,13 +39,12 @@ _What is your product, what is the AI bet, and what are you asking your CEO or b
 
 ## The Moat (M2)
 
-**Why this won't get copied in 6 months.**
+**Why customers will stay.**
 
-- **Data Flywheel Score:** __/20
-- **Weakest Loop:**
-- **Competitive Position:** [describe axes + placement]
-- **Encroachment Defense:**
-- **Vendor Portability:** Ready / Partial / Locked
+- **Workflow moat:** [where you are, and the next level]
+- **Data moat:** [what your product saves and learns from]
+- **Could your bet absorb a model change today?**
+- **This week, we will:**
 
 → Details: [`02-the-moat/`](02-the-moat/)
 
@@ -122,8 +121,7 @@ my-ai-product-strategy/
 ├── 01-the-bet/
 │   └── ai-bet.md                      ← M1: your bet, its scores and prototype link
 ├── 02-the-moat/
-│   ├── data-flywheel.md               ← M2: flywheel loops + positioning
-│   └── kill-switch.md                 ← M2: vendor portability audit
+│   └── moat-plan.md                   ← M2: your moats and your plan for a model change
 ├── 03-the-margin/
 │   └── cost-curve.md                  ← M3: costs, pricing, stress tests
 ├── 04-the-contract/
