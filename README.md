@@ -13,7 +13,7 @@ This is a **template repo**. Click **Use this template → Create a new reposito
 | 1 | **The Bet** (your AI bet, its scores and a prototype) | M1 | ☐ | `01-the-bet/ai-bet.md` |
 | 2 | **The Moat** (why customers stay) | M2 | ☐ | `02-the-moat/moat-plan.md` |
 | 3 | **The Margin** (cost and price) | M3 | ☐ | `03-the-margin/cost-curve.md` |
-| 4 | **The Contract** (the reliability contract) | M4 | ☐ | `04-the-contract/reliability-contract.md` |
+| 4 | **The Contract** | M4 | ☐ | `04-the-contract/reliability-contract.md` |
 | 5 | **The Guardrails** (what holds as it grows) | M5 | ☐ | `05-the-guardrails/compounding-system.md` |
 | 6 | **The Pitch** (roadmap and board presentation) | M6 | ☐ | `06-the-pitch/roadmap.md`, `final-presentation.html` |
 
