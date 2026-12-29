@@ -1,4 +1,4 @@
-# Golden Dataset & Reliability Contract
+# Reliability Contract
 
 > Module 4 · AI Product Strategy for Leaders
 
