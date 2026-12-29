@@ -68,11 +68,11 @@ _What is your product, what is the AI bet, and what are you asking your CEO or b
 
 **Why users will trust a probabilistic system.**
 
-- **Reliability Target:**
-- **Golden Dataset:** __ rows, __ adversarial
-- **Confidence UX:** [approach]
-- **HITL Architecture:**
-- **Failure Mode Coverage:**
+- **Accuracy target and alert threshold:**
+- **Golden dataset:** __ cases, __ adversarial
+- **When it’s unsure, the user sees:**
+- **Who reviews, and when:**
+- **Must never happen:**
 
 → Details: [`04-the-contract/`](04-the-contract/)
 

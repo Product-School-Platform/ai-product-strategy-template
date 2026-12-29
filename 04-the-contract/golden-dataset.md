@@ -1,39 +1,43 @@
 # Golden Dataset & Reliability Contract
 
-## Golden Dataset Spec
+> Module 4 · AI Product Strategy for Leaders
 
-| # | Input | Expected Output | Edge Case? | Judge Type |
-|---|-------|----------------|-----------|-----------|
-| 1 | | | Y/N | rule / LLM |
-| 2 | | | Y/N | rule / LLM |
-| 3 | | | Y/N | rule / LLM |
-| 4 | | | Y/N | rule / LLM |
-| 5 | | | Y/N | rule / LLM |
+## Golden dataset spec
 
-**Adversarial rows included:** __
-**Coverage gaps identified by partner:**
+| # | Type | Input | Expected output | Graded by |
+|---|---|---|---|---|
+| 1 | Core | _____ | _____ | _____ |
+| 2 | Core | _____ | _____ | _____ |
+| 3 | Core | _____ | _____ | _____ |
+| 4 | Core | _____ | _____ | _____ |
+| 5 | Core | _____ | _____ | _____ |
+| 6 | Edge | _____ | _____ | _____ |
+| 7 | Edge | _____ | _____ | _____ |
+| 8 | Adversarial | _____ | _____ | _____ |
+| 9 | Adversarial | _____ | _____ | _____ |
+| 10 | Adversarial | _____ | _____ | _____ |
 
-## Confidence UX Design
+## Confidence UX design
 
-**Approach:** show uncertainty / tiered confidence / human-in-loop trigger
+- **Edge case:** _____ → _____
+- **Adversarial case:** _____ → _____
 
-**High confidence (>90%):**
-**Medium confidence (70-90%):**
-**Low confidence (<70%):**
+## HITL architecture
 
-**User control surface:**
+**Who reviews, and when:** _____
+**Most reviews a week:** _____
+Corrections go into the golden dataset.
 
-## Reliability Contract
+## Reliability contract
 
-| Metric | Target | Measurement | Alert Threshold |
-|--------|--------|-------------|-----------------|
-| Accuracy | | | |
-| Hallucination rate | | | |
-| Latency (p95) | | | |
-| Drift velocity | | | |
+**Owner:** _____
+**A right answer:** _____
 
-## HITL Architecture
-<!-- When does a human step in? What's the escalation path? -->
+| Measure | Target | Alert threshold | How you measure it | What happens | What your user gets |
+|---|---|---|---|---|---|
+| Accuracy | _____ | _____ | _____ | _____ | _____ |
+| Hallucination rate | _____ | _____ | _____ | _____ | _____ |
+| Latency (p95) | _____ | _____ | _____ | _____ | _____ |
+| Drift | _____ | _____ | _____ | _____ | _____ |
 
-## Red-Team Findings
-*What failure mode did your partner find that you missed?*
+**Must never happen:** _____
