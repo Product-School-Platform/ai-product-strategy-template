@@ -1,4 +1,4 @@
-# Model the AI Cost Against the Price
+# Model AI Costs to Protect Your Margins
 
 > Module 3 · AI Product Strategy for Leaders
 
