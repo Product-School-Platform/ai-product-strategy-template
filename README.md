@@ -11,10 +11,10 @@ This is a **template repo**. Click **Use this template → Create a new reposito
 | # | Deliverable | Module | Status | File |
 |---|---|---|---|---|
 | 1 | **The Bet** (your AI bet, its scores and a prototype) | M1 | ☐ | `01-the-bet/ai-bet.md` |
-| 2 | **The Moat** (what competitors cannot copy) | M2 | ☐ | `02-the-moat/data-flywheel.md`, `02-the-moat/kill-switch.md` |
-| 3 | **The Margin** (cost and pricing) | M3 | ☐ | `03-the-margin/cost-curve.md` |
-| 4 | **The Contract** (the reliability promise) | M4 | ☐ | `04-the-contract/golden-dataset.md` |
-| 5 | **The Guardrails** (what holds as it grows) | M5 | ☐ | `05-the-guardrails/compounding-system.md` |
+| 2 | **The Moat** (why customers stay) | M2 | ☐ | `02-the-moat/moat-plan.md` |
+| 3 | **The Margin** (cost and price) | M3 | ☐ | `03-the-margin/cost-curve.md` |
+| 4 | **The Contract** | M4 | ☐ | `04-the-contract/reliability-contract.md` |
+| 5 | **The Guardrails** (what holds as it grows) | M5 | ☐ | `05-the-guardrails/scaling-plan.md` |
 | 6 | **The Pitch** (roadmap and board presentation) | M6 | ☐ | `06-the-pitch/roadmap.md`, `final-presentation.html` |
 
 ## The strategy in one sentence
@@ -39,13 +39,12 @@ _What is your product, what is the AI bet, and what are you asking your CEO or b
 
 ## The Moat (M2)
 
-**Why this won't get copied in 6 months.**
+**Why customers will stay.**
 
-- **Data Flywheel Score:** __/20
-- **Weakest Loop:**
-- **Competitive Position:** [describe axes + placement]
-- **Encroachment Defense:**
-- **Vendor Portability:** Ready / Partial / Locked
+- **Workflow moat:** [where you are, and the next level]
+- **Data moat:** [what your product saves and learns from]
+- **Could your bet absorb a model change today?**
+- **This week, we will:**
 
 → Details: [`02-the-moat/`](02-the-moat/)
 
@@ -53,13 +52,13 @@ _What is your product, what is the AI bet, and what are you asking your CEO or b
 
 ## The Margin (M3)
 
-**Will this make money or bleed it?**
+**What your AI costs, and what you charge for it.**
 
-- **Gross Margin (current):**
-- **Gross Margin (AI-adjusted):**
-- **Pricing Model:**
-- **Cascading Strategy:**
-- **Break-even at:**
+- **Gross margin today:**
+- **Gross margin with routing:**
+- **What we sell:** [access or outcome, and the unit of work]
+- **Pricing model and price level:**
+- **We want approval to:**
 
 → Details: [`03-the-margin/`](03-the-margin/)
 
@@ -69,11 +68,11 @@ _What is your product, what is the AI bet, and what are you asking your CEO or b
 
 **Why users will trust a probabilistic system.**
 
-- **Reliability Target:**
-- **Golden Dataset:** __ rows, __ adversarial
-- **Confidence UX:** [approach]
-- **HITL Architecture:**
-- **Failure Mode Coverage:**
+- **Accuracy target and alert threshold:**
+- **Golden dataset:** __ cases, __ adversarial
+- **When it’s unsure, the user sees:**
+- **Who reviews, and when:**
+- **Must never happen:**
 
 → Details: [`04-the-contract/`](04-the-contract/)
 
@@ -81,13 +80,13 @@ _What is your product, what is the AI bet, and what are you asking your CEO or b
 
 ## The Guardrails (M5)
 
-**What breaks when this scales — and what compounds.**
+**What you add next, and what keeps it safe.**
 
-- **Compounding System:** [describe feedback loops]
-- **Governance Posture:** [approach]
-- **Shadow AI Status:** __ tools found, __ triaged
-- **Agent Boundaries:**
-- **Regulatory Exposure:**
+- **Next feature, and what your bet passes to it:**
+- **Connection decision:** [connect them, fix something first or keep them apart]
+- **What it may do on its own:**
+- **Who checks it, and how often:**
+- **Workarounds to build or partner on:**
 
 → Details: [`05-the-guardrails/`](05-the-guardrails/)
 
@@ -122,14 +121,13 @@ my-ai-product-strategy/
 ├── 01-the-bet/
 │   └── ai-bet.md                      ← M1: your bet, its scores and prototype link
 ├── 02-the-moat/
-│   ├── data-flywheel.md               ← M2: flywheel loops + positioning
-│   └── kill-switch.md                 ← M2: vendor portability audit
+│   └── moat-plan.md                   ← M2: your moats and your plan for a model change
 ├── 03-the-margin/
-│   └── cost-curve.md                  ← M3: costs, pricing, stress tests
+│   └── cost-curve.md                  ← M3: margin, cost curve and pricing
 ├── 04-the-contract/
-│   └── golden-dataset.md              ← M4: evals, confidence UX, reliability
+│   └── reliability-contract.md              ← M4: evals, confidence UX, reliability
 ├── 05-the-guardrails/
-│   └── compounding-system.md          ← M5: loops, governance, shadow AI
+│   └── scaling-plan.md                ← M5: shadow AI, your next feature and its rules
 ├── 06-the-pitch/
 │   └── roadmap.md                     ← M6: roadmap + board pitch
 └── final-presentation.html            ← M6: your board presentation
