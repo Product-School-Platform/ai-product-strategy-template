@@ -14,7 +14,7 @@ This is a **template repo**. Click **Use this template → Create a new reposito
 | 2 | **The Moat** (why customers stay) | M2 | ☐ | `02-the-moat/moat-plan.md` |
 | 3 | **The Margin** (cost and price) | M3 | ☐ | `03-the-margin/cost-curve.md` |
 | 4 | **The Contract** | M4 | ☐ | `04-the-contract/reliability-contract.md` |
-| 5 | **The Guardrails** (what holds as it grows) | M5 | ☐ | `05-the-guardrails/compounding-system.md` |
+| 5 | **The Guardrails** (what holds as it grows) | M5 | ☐ | `05-the-guardrails/scaling-plan.md` |
 | 6 | **The Pitch** (roadmap and board presentation) | M6 | ☐ | `06-the-pitch/roadmap.md`, `final-presentation.html` |
 
 ## The strategy in one sentence
@@ -80,13 +80,13 @@ _What is your product, what is the AI bet, and what are you asking your CEO or b
 
 ## The Guardrails (M5)
 
-**What breaks when this scales — and what compounds.**
+**What you add next, and what keeps it safe.**
 
-- **Compounding System:** [describe feedback loops]
-- **Governance Posture:** [approach]
-- **Shadow AI Status:** __ tools found, __ triaged
-- **Agent Boundaries:**
-- **Regulatory Exposure:**
+- **Next feature, and what your bet passes to it:**
+- **Connection decision:** [connect them, fix something first or keep them apart]
+- **What it may do on its own:**
+- **Who checks it, and how often:**
+- **Workarounds to build or partner on:**
 
 → Details: [`05-the-guardrails/`](05-the-guardrails/)
 
@@ -127,7 +127,7 @@ my-ai-product-strategy/
 ├── 04-the-contract/
 │   └── reliability-contract.md              ← M4: evals, confidence UX, reliability
 ├── 05-the-guardrails/
-│   └── compounding-system.md          ← M5: loops, governance, shadow AI
+│   └── scaling-plan.md                ← M5: shadow AI, your next feature and its rules
 ├── 06-the-pitch/
 │   └── roadmap.md                     ← M6: roadmap + board pitch
 └── final-presentation.html            ← M6: your board presentation
